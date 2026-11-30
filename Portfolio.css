@@ -1,0 +1,116 @@
+html {background-color:#87EDFF;}
+
+body {
+    background-color:#FFFFFF;
+    margin-left:100px;
+    margin-right:100px;
+    width:1300px;
+    padding-bottom:1px;
+    border-radius:15px;
+}
+
+h1 {
+    font-style:bold;
+    text-align:center;
+    font-size:60px;
+}
+
+h2 {font-size:50px;
+    font-style:bold;
+    text-align:center;
+}
+
+h3 {
+    font-size:40px;
+    font-style:bold;
+}
+
+#nom{
+    font-style:italic;
+}
+
+.intro {
+    font-size:27px;
+    background-color:#44BDFF;
+    border-radius:12px;
+    margin-left:50px;
+    margin-right:50px;
+    padding:20px;
+    height:300px;
+    margin-bottom:50px;
+    box-shadow: 4px 4px 5px #000000;
+}
+
+.formation {
+    font-size:27px;
+    background-color:#44BDFF;
+    border-radius:12px;
+    margin-left:50px;
+    margin-right:50px;
+    padding:20px;
+    height:250px;
+    margin-bottom:50px;
+    box-shadow: 4px 4px 5px #000000;
+}
+
+.projets {
+    padding-top:1px;
+    font-size:20px;
+    background-color:#44BDFF;
+    border-radius:12px;
+    margin-left:50px;
+    margin-right:50px;
+    text-align:center;
+    margin-bottom:50px;
+    padding-bottom:5px;
+    box-shadow: 4px 4px 5px #000000;
+}
+
+.contacts {
+    padding-top:1px;
+    font-size:20px;
+    background-color:#44BDFF;
+    border-radius:12px;
+    margin-left:50px;
+    margin-right:50px;
+    text-align:center;
+    margin-bottom:50px;
+    padding-bottom:5px;
+    box-shadow: 4px 4px 5px #000000;
+}
+
+.bandeau {
+    font-size:20px;
+    background-color:#44BDFF;
+    border-radius:12px;
+    margin-left:50px;
+    margin-right:50px;
+    text-align:center;
+    margin-bottom:50px;
+    padding:1px;
+    box-shadow: 4px 4px 5px #000000;
+}
+
+
+a{
+    font-size:20px;
+    background-color:#44BDFF;
+    margin-left:1100px;
+    margin-top:10px;
+    text-align:center;
+    text-decoration: none;
+    display: inline-block;
+    color:#00000;
+    padding:3px;
+    border-radius:12px;
+    box-shadow: 4px 4px 5px #000000;
+}
+
+#preuvehori{
+    font-size:20px;
+    border-radius:12px;
+    margin-left:50px;
+    margin-right:50px;
+    height:500px;
+    width:400px;
+}
