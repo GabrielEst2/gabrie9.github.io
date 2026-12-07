@@ -1,4 +1,21 @@
-html {background-color:#87EDFF;}
+html {background-color:#87EDFF;
+    display:flex;
+    flex-direction:column;
+    align-items:center;   
+}
+
+*, *::before, *::after {
+  box-sizing: border-box;
+}
+
+
+
+/* Empêche les images, vidéos ou tableaux de dépasser l'écran */
+img, video, svg, table {
+  max-width: 100%;
+  height: auto;
+}
+
 
 body {
     background-color:#FFFFFF;
@@ -7,6 +24,16 @@ body {
     width:1300px;
     padding-bottom:1px;
     border-radius:15px;
+    padding: 1rem;      /* Marge intérieure confortable sur petit écran */
+    line-height: 1.5;
+}
+html, body {
+  margin: 0;
+  padding: 0;
+  width: 100%;
+  max-width: 100%;
+  overflow-x: hidden; /* Évite le scroll horizontal accidentel */
+  font-size: 16px;    /* Taille lisible sur mobile */
 }
 
 h1 {
@@ -36,7 +63,6 @@ h3 {
     margin-left:50px;
     margin-right:50px;
     padding:20px;
-    height:300px;
     margin-bottom:50px;
     box-shadow: 4px 4px 5px #000000;
 }
@@ -48,7 +74,7 @@ h3 {
     margin-left:50px;
     margin-right:50px;
     padding:20px;
-    height:250px;
+
     margin-bottom:50px;
     box-shadow: 4px 4px 5px #000000;
 }
